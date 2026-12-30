@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f6f3fa;
+  --color-canvas-alt: #efeaf6;
+  --color-surface: #ffffff;
+  --color-surface-tint: #ede6f5;
+  --color-plum-950: #1f1028;
+  --color-plum-900: #2b1637;
+  --color-plum-700: #4c3a59;
+  --color-plum-500: #6e5b7d;
+  --color-accent: #6d38b5;
+  --color-accent-hover: #5a2c99;
+  --color-accent-soft: #e9e0f5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-plum-950);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.road-grid-bg {
+  background-color: #e9eef0;
+  background-image:
+    linear-gradient(to right, rgba(43, 22, 55, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 22, 55, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

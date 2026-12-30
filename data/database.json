@@ -1,0 +1,69 @@
+{
+  "hazards": [
+    {
+      "id": "haz-101",
+      "roadName": "AV Appa Rao Road, Rajahmundry",
+      "lat": 17.0005,
+      "lng": 81.804,
+      "severity": "high",
+      "aiConfidence": 0.94,
+      "status": "verified",
+      "notes": "Deep waterlogged pothole near left lane; hard to spot after dusk rainfall.",
+      "photoUrl": "/src/assets/images/hazard_waterlogged_pothole_1798540447357.jpg",
+      "reportedBy": "Prototype Unit 1",
+      "createdAt": "2026-12-28T09:15:00.000Z",
+      "updatedAt": "2026-12-28T09:30:00.000Z"
+    },
+    {
+      "id": "haz-102",
+      "roadName": "Danavaipeta Main Junction",
+      "lat": 17.0062,
+      "lng": 81.7894,
+      "severity": "medium",
+      "aiConfidence": 0.87,
+      "status": "open",
+      "notes": "Cluster of weathered edge cracks and shallow surface depression near the curb.",
+      "photoUrl": "/src/assets/images/hazard_surface_cracks_1798540446922.jpg",
+      "reportedBy": "Prototype Unit 1",
+      "createdAt": "2026-12-28T11:40:00.000Z",
+      "updatedAt": "2026-12-28T11:40:00.000Z"
+    },
+    {
+      "id": "haz-103",
+      "roadName": "NH-16 Service Lane (GIET Approach)",
+      "lat": 17.0189,
+      "lng": 81.8152,
+      "severity": "low",
+      "aiConfidence": 0.81,
+      "status": "repaired",
+      "notes": "Patched with fresh blacktop by municipal maintenance crew after photo review.",
+      "photoUrl": "/src/assets/images/hazard_repaired_asphalt_1798540448049.jpg",
+      "reportedBy": "Field Test Rider",
+      "createdAt": "2026-12-27T15:20:00.000Z",
+      "updatedAt": "2026-12-29T08:00:00.000Z"
+    }
+  ],
+  "validations": [
+    {
+      "id": "val-201",
+      "testLocation": "AV Appa Rao Road Test Strip",
+      "aiMatchedManual": true,
+      "gpsErrorMeters": 3.2,
+      "uploadSynced": true,
+      "voiceClarityRating": 5,
+      "riderFeedback": "Voice warning triggered around 120m ahead; clear and non-distracting in traffic.",
+      "createdAt": "2026-12-28T10:05:00.000Z"
+    },
+    {
+      "id": "val-202",
+      "testLocation": "Danavaipeta Evening Low-Light Run",
+      "aiMatchedManual": true,
+      "gpsErrorMeters": 4.8,
+      "uploadSynced": true,
+      "voiceClarityRating": 4,
+      "riderFeedback": "Report cached locally during weak cellular signal and synced cleanly on reconnect.",
+      "createdAt": "2026-12-28T18:45:00.000Z"
+    }
+  ],
+  "queries": []
+}

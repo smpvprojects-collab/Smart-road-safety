@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Smart Road Safety System",
+  "description": "Full-stack road hazard detection, GPS mapping, offline sync, and rider voice alert platform by Team Alpha Gen, GIET Polytechnic, Rajahmundry.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
